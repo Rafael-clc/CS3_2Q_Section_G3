@@ -1,7 +1,7 @@
 #Juan Paulo Andretti H. De Leon
 
 from Manlapaz import Movie
-from JM import Watchlist
+from Rodriguez import Watchlist
 
 watchlist = Watchlist()				
 				
