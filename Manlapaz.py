@@ -11,3 +11,4 @@ class Movie:
 				
     def __str__(self):				
         return f"{self.title} - {self.director}"
+#Sir, we initially did this on Andretti's device last week, and we did the finalization on our devices this weekend
