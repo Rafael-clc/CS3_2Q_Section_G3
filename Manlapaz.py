@@ -1,4 +1,4 @@
-#Lorenzo Karl Manlapaz
+#Lorenzo Karl P. Manlapaz
 
 class Movie:				
 				
@@ -10,4 +10,4 @@ class Movie:
         self.rating = rating				
 				
     def __str__(self):				
-        return f"{self.title} - {self.director}"				
+        return f"{self.title} - {self.director}"
